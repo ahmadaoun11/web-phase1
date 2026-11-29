@@ -1,0 +1,24 @@
+{
+  "name": "travel-go",
+  "version": "1.0.0",
+  "description": "TravelGo - Plan, browse and book your trips in one place",
+  "scripts": {
+    "start": "node backend/server.js",
+    "build": "cd client && npm run build",
+    "dev:backend": "cd backend && node --watch server.js",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "cd backend && npm install && cd ../client && npm install"
+  },
+  "keywords": [
+    "react",
+    "bootstrap",
+    "nodejs",
+    "express",
+    "travelgo",
+    "chatbot",
+    "ai-agents"
+  ],
+  "author": "TravelGo Team",
+  "license": "ISC"
+}
+
